@@ -1,0 +1,8 @@
+
+Project Roadmap
+=================================================
+
+1. Add user registration & login with JWT.
+2. Protect product CRUD routes (only admins can add/edit/delete).
+3. Add pagination, search, and filtering for products.
+
