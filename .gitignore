@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+backend/.env
+
+# Virtual environment
+venv/
+myenv/
+
+# Node.js
+node_modules/
+dist/
+build/
+frontend/.env
+
+# OS / Editor
+.DS_Store
+.vscode/
+*.log
+*.mp4
